@@ -1,0 +1,85 @@
+/* Remove margens padrão e define fonte básica */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Corpo da página */
+body {
+  /* Centraliza o conteúdo usando flexbox */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Ocupa a tela inteira */
+  height: 100vh;
+
+  /* Cor de fundo */
+  background: #f4f6f8;
+}
+
+/* Container externo (pode ser útil futuramente) */
+.login-container {
+  width: 100%;
+}
+
+/* Caixa de login */
+.login-box {
+  /* Largura máxima */
+  width: 100%;
+  max-width: 350px;
+
+  /* Centraliza automaticamente */
+  margin: auto;
+
+  /* Estilo visual */
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+
+  /* Sombra leve */
+  box-shadow: 0 2px 10px #0001;
+}
+
+/* Título */
+.login-box h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Espaçamento entre os elementos do formulário */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Rótulos (E-mail / Senha) */
+label {
+  font-weight: bold;
+}
+
+/* Campos de entrada */
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Botão */
+button {
+  background: #ff9900;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* Efeito ao passar o mouse */
+button:hover {
+  background: #e68a00;
+}
